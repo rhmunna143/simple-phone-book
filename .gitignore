@@ -1,0 +1,44 @@
+# Java desktop
+*.class
+*.jar
+*.war
+*.ear
+hs_err_pid*
+
+# Build outputs
+bin/
+out/
+target/
+build/
+
+# IDE
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+.project
+.classpath
+.settings/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Android/Gradle
+android-app/.gradle/
+android-app/.idea/
+android-app/.android/
+android-app/.cxx/
+android-app/captures/
+android-app/externalNativeBuild/
+android-app/local.properties
+android-app/**/build/
+android-app/**/out/
+
+# Kotlin/Compose caches
+android-app/.kotlin/
+android-app/.metadata/
